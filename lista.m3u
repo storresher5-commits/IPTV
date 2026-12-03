@@ -7,26 +7,89 @@ acestream:?infohash=1a9881100f3f1dcd2c7d5801f83ce5d2f425ce7e&title=Resident%20Ev
 #EXTINF:-1 tvg-id="" tvg-logo="https://www.cinesa.es/media/ldwfo42g/ref_tj4_poster_paititi_0014_low_1920px.jpg" group-title="Peliculas", Tadeo Jones Y La Lámpara Maravillosa
 acestream:?infohash=3a9e9da7d372fc2e4a796b2e420d8547a151b323&title=Tadeo%20Jones%20y%20La%20Lampara%20Maravillosa%20%5BBluray%20720p%5D%5BEsp%5D&transport_type=bt
 
+#EXTINF:-1 tvg-id="La1.TV" tvg-name="La 1" tvg-logo="https://graph.facebook.com/la1detve/picture?width=200&height=200" group-title="TDT",La 1
+https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
+#EXTINF:-1 tvg-id="La2.TV" tvg-name="La 2" tvg-logo="https://graph.facebook.com/la2detve/picture?width=200&height=200" group-title="TDT",La 2
+https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8
+#EXTINF:-1 tvg-id="Antena3.es" tvg-name="Antena 3" tvg-logo="https://i.imgur.com/j3SP4BS.png" group-title="TDT",Antena 3
+http://177.10.184.193:8000/play/a06a/index.m3u8
+#EXTINF:-1 tvg-id="Cuatro.es" tvg-name="Cuatro" tvg-logo="https://i.imgur.com/zROxNap.png" group-title="TDT",Cuatro
+https://livehlsdai-i.akamaihd.net/hls/live/571643/cuatro/bitrate_1.m3u8
+#EXTINF:-1 tvg-id="Telecinco.es" tvg-name="Telecinco" tvg-logo="https://i.imgur.com/JECsKdk.png" group-title="TDT",Telecinco
+https://livehlsdai-i.akamaihd.net/hls/live/571640/telecinco/bitrate_1.m3u8
+#EXTINF:-1 tvg-id="LaSexta.es" tvg-name="La Sexta" tvg-logo="https://i.imgur.com/b59MxgM.png" group-title="TDT",La Sexta
+http://a3live-lh.akamaihd.net/i/lasexta_1@35272/master.m3u8
+#EXTINF:-1 tvg-id="Neox.es" tvg-name="Neox" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/neox-es.png" group-title="TDT",Neox
+http://a3live-lh.akamaihd.net/i/nxhds/geoneox_1@35261/master.m3u8
+#EXTINF:-1 tvg-id="Nova.es" tvg-name="Nova" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/nova-es.png" group-title="TDT",Nova
+http://40.160.24.55/Nova/index.m3u8
+#EXTINF:-1 tvg-id="Mega.es" tvg-name="Mega" tvg-logo="https://i.imgur.com/Udrt2eK.png" group-title="TDT",Mega
+http://a3live-lh.akamaihd.net/i/mghds/geomega_1@328914/master.m3u8
+#EXTINF:-1 tvg-id="FactoriadeFiccion.es" tvg-name="FDF" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/fdf-es.png" group-title="TDT",FDF
+https://mdslivehls-i.akamaihd.net/hls/live/571650/fdf/bitrate_1.m3u8
+#EXTINF:-1 tvg-id="Boing.es" tvg-name="Boing" tvg-logo="https://i.imgur.com/nUYuCAP.png" group-title="TDT",Boing
+https://mdslivehls-i.akamaihd.net/hls/live/571647/boing/bitrate_1.m3u8
+#EXTINF:-1 tvg-id="24Horas.TV" tvg-name="24h" tvg-logo="https://pbs.twimg.com/profile_images/1634293543987453954/mb1Rzmso_200x200.jpg" group-title="TDT",24h
+https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8
+#EXTINF:-1 tvg-id="TDP.TV" tvg-name="Teledeporte" tvg-logo="https://graph.facebook.com/teledeporteRTVE/picture?width=200&height=200" group-title="TDT",Teledeporte
+https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8
+#EXTINF:-1 tvg-id="Clan.TV" tvg-name="Clan" tvg-logo="https://graph.facebook.com/clantve/picture?width=200&height=200" group-title="TDT",Clan
+https://rtvelivestream.rtve.es/rtvesec/clan/clan_main_dvr.m3u8
+#EXTINF:-1 tvg-id="BOM.TV" tvg-name="BOM Cine" tvg-logo="https://pbs.twimg.com/profile_images/1450728866377568257/B8HFyLJe_200x200.jpg" group-title="TDT",BOM Cine
+https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
+#EXTINF:-1 tvg-id="Squirrel.TV" tvg-name="Squirrel" tvg-logo="https://pbs.twimg.com/profile_images/1868605710218514432/98bLWAHa_200x200.jpg" group-title="TDT",Squirrel
+https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
+#EXTINF:-1 tvg-id="Squirrel2.TV" tvg-name="Squirrel2" tvg-logo="https://pbs.twimg.com/profile_images/2007038154994294784/NqJe7hvI_200x200.jpg" group-title="TDT",Squirrel2
+https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8
+#EXTINF:-1 tvg-id="ElToroTV.TV" tvg-name="El Toro TV" tvg-logo="https://graph.facebook.com/eltorotv.es/picture?width=200&height=200" group-title="TDT",El Toro TV
+https://streaming-1.eltorotv.com/lb0/eltorotv-streaming-web/index.m3u8
+#EXTINF:-1 tvg-id="13.TV" tvg-name="TRECE" tvg-logo="https://graph.facebook.com/TRECEtves/picture?width=200&height=200" group-title="TDT",TRECE
+https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/021/playlist.m3u8
+#EXTINF:-1 tvg-id="Euronews.TV" tvg-name="Euronews" tvg-logo="https://graph.facebook.com/es.euronews/picture?width=200&height=200" group-title="TDT",Euronews
+https://69c8e7fb.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/WGlhb21pLWV1X0V1cm9uZXdzU3BhbmlzaF9ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="ElPais.TV" tvg-name="El País" tvg-logo="https://graph.facebook.com/elpais/picture?width=200&height=200" group-title="TDT",El País
+https://d2epgk1fomaa1g.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9n8y4tw0bk3an/live/fast-channel-el-pais/fast-channel-el-pais.m3u8
+#EXTINF:-1 tvg-id="ElConfidencial.TV" tvg-name="El Confidencial" tvg-logo="https://graph.facebook.com/elconfidencial/picture?width=200&height=200" group-title="TDT",El Confidencial
+https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-bmo0niz694whx.m3u8
+#EXTINF:-1 tvg-id="Negocios.TV" tvg-name="Negocios TV" tvg-logo="https://graph.facebook.com/Negociostele/picture?width=200&height=200" group-title="TDT",Negocios TV
+https://negociostv-negociostv-samsunges.amagi.tv/hls/amagi_hls_data_negociost-negociostv-samsunges/CDN/playlist.m3u8
+#EXTINF:-1 tvg-id="RMTV.TV" tvg-name="Real Madrid TV" tvg-logo="https://graph.facebook.com/RealMadrid/picture?width=200&height=200" group-title="TDT",Real Madrid TV
+https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
+#EXTINF:-1 tvg-id="APUNT.TV" tvg-name="À Punt" tvg-logo="https://graph.facebook.com/apuntmedia/picture?width=200&height=200" group-title="TDT",À Punt
+https://fastly.live.brightcove.com/1846756479408303045/eu-central-1/6057955885001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiZWFxNWh4LmVncmVzcy53YzQ3bTEiLCJhY2NvdW50X2lkIjoiNjA1Nzk1NTg4NTAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU3OTU1ODg1MDAxIl0sImp0aSI6IjE4NDY3NTY0Nzk0MDgzMDMwNDUifQ.o6wb_VA-TVxl3ERgr7FKLlaTjY7smErmsf73QAydySE/playlist-hls-dvr.m3u8
+#EXTINF:-1 tvg-id="Canarias.TV" tvg-name="TV Canaria (RTVC)" tvg-logo="https://graph.facebook.com/RadioTelevisionCanaria/picture?width=200&height=200" group-title="TDT",TV Canaria (RTVC)
+https://rtvclive.flumotion.cloud/rtvc1live/smil:channel1PRG.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="TVGAL.TV" tvg-name="TVG" tvg-logo="https://graph.facebook.com/CRTVG/picture?width=200&height=200" group-title="TDT",TVG
+https://crtvg-europa.flumotion.cloud/playlist_dvr.m3u8
+#EXTINF:-1 tvg-id="RTVE_SomosCine.TV" tvg-name="Somos Cine (RTVE)" tvg-logo="https://graph.facebook.com/rtveplay/picture?width=200&height=200" group-title="TDT",Somos Cine (RTVE)
+https://rtvelivestream.rtve.es/eventual/gofast/playm6_main.m3u8
+#EXTINF:-1 tvg-id="PopularMU.TV" tvg-name="Popular TV Murcia" tvg-logo="https://pbs.twimg.com/profile_images/2116849690226380800/JoFN9Vgz_200x200.jpg" group-title="TDT",Popular TV Murcia
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=12690&live=1
+#EXTINF:-1 tvg-name="Canal 1 Mar Menor Torre Pacheco" tvg-logo="https://graph.facebook.com/tuwebtv/picture?width=200&height=200" group-title="TDT",Canal 1 Mar Menor Torre Pacheco
+https://directo.tuwebtv.es/canal1.m3u8
+#EXTINF:-1 tvg-name="Arabí TV" tvg-logo="https://graph.facebook.com/arabitvyecla/picture?width=200&height=200" group-title="TDT",Arabí TV
+https://streamtv2.elitecomunicacion.cloud:3628/live/arabitv2025live.m3u8
+
 #EXTINF:-1 tvg-id="DAZN_Baloncesto_720p_" tvg-name="DAZN Baloncesto 720p **" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN Baloncesto 720p **
-acestream://81726596472933c3dfc9b3cd31fef7d0716c8ba4
+acestream://3cc524b7fd999998c0d14c478e6f9391eb7fdf23
 
 #EXTINF:-1 tvg-id="DAZN_Baloncesto_1080p_" tvg-name="DAZN Baloncesto 1080p **" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN Baloncesto 1080p **
-acestream://e1e543b882178ea985f27285ec87c698d6553027
+acestream://197bc4543a34b3667c4bd0ae5756fdd0b1c525f3
 
 #EXTINF:-1 tvg-id="DAZN_Baloncesto_2_720p_" tvg-name="DAZN Baloncesto 2 720p *" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN Baloncesto 2 720p *
-acestream://0ddecad49d6b1d9546dd599514e9ccf9deb95bf7
+acestream://add01077678e4ad3ddb9df802db926573f3ca089
 
 #EXTINF:-1 tvg-id="DAZN_Baloncesto_3_720p_" tvg-name="DAZN Baloncesto 3 720p *" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN Baloncesto 3 720p *
-acestream://9a55697bb16e7b5352e7a82456e4e67a5690965e
+acestream://bafcab6b8c64994f362e3683a096cc0d2eedaceb
 
 #EXTINF:-1 tvg-id="DAZN_Baloncesto_3_1080p_" tvg-name="DAZN Baloncesto 3 1080p **" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN Baloncesto 3 1080p **
 acestream://e4cc41e787e3f44bb766520a3b4b64e2baa5977c
 
 #EXTINF:-1 tvg-id="M_Baloncesto_1080p_" tvg-name="M+ Baloncesto 1080p *" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="DEPORTES",M+ Baloncesto 1080p *
-acestream://d9e468180fcd3dcd45141dc09f56ea21eb88912e
+acestream://c163653b1f2640f6e540ce7eb12f5dd5cb7207f1
 
 #EXTINF:-1 tvg-id="M_Baloncesto_2_1080p_" tvg-name="M+ Baloncesto 2 1080p *" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="DEPORTES",M+ Baloncesto 2 1080p *
-acestream://dce8628942410de57606a6849ab6be46de3f9458
+acestream://d8141538ee44f1a0f441b4457111187b980a758b
 
 #EXTINF:-1 tvg-id="M_Baloncesto_2_1080p_" tvg-name="M+ Baloncesto 2 1080p **" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="DEPORTES",M+ Baloncesto 2 1080p **
 acestream://d43d6e5e0a6c9ec24f85bbab92d5c8a2771a1572
@@ -44,16 +107,19 @@ acestream://d2b46901e81e835371df1e07c1cc15699b46ed52
 acestream://a480728284f91ea3dc2a0b710f40b0e42a44dc43
 
 #EXTINF:-1 tvg-id="DAZN_1_1080p_" tvg-name="DAZN 1 1080p *" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN 1 1080p *
-acestream://626f30abf7243049bbb9035218784265976d3108
+acestream://31c1bd0e1042d57254cf7c23d4d691eadbd1abb9
+
+#EXTINF:-1 tvg-id="DAZN_1_1080p_" tvg-name="DAZN 1 1080p *" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN 1 1080p *
+acestream://28424d523d5c970e75206f4fbcffd99895f10f35
 
 #EXTINF:-1 tvg-id="DAZN_1_1080p_" tvg-name="DAZN 1 1080p **" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN 1 1080p **
-acestream://bf63a4c8b96f3f75100c6863368bb142d6c67633
+acestream://e222d47f71f0abd349d16c80f21e05e2363b7d6f
 
 #EXTINF:-1 tvg-id="DAZN_2_720p_" tvg-name="DAZN 2 720p **" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN 2 720p **
-acestream://9b02402621c83b8b68f1d83a7bbb1b972b4abe5e
+acestream://e222d47f71f0abd349d16c80f21e05e2363b7d6f
 
 #EXTINF:-1 tvg-id="DAZN_2_1080p_" tvg-name="DAZN 2 1080p *" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN 2 1080p *
-acestream://b649d084ca326e77a26ce78d172a003e320bc4d7
+acestream://4bb50a5b7408b01110a1923db1338a5a48e7353a
 
 #EXTINF:-1 tvg-id="DAZN_2_1080p_" tvg-name="DAZN 2 1080p **" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN 2 1080p **
 acestream://55616eb11715c5ce83659f28e3aa191f95ff7cef
@@ -77,28 +143,28 @@ acestream://3ff822ee375ac632d7b91fe31b0fe66fed020c2e
 acestream://196a1dd0363a0883d9d1b1c0f703f2cfe0df99b7
 
 #EXTINF:-1 tvg-id="DAZN_F1_720p_" tvg-name="DAZN F1 720p *" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="MOTOR",DAZN F1 720p *
-acestream://9769aadd250b0701c0bcda94a407f9a2bcc9e207
+acestream://f2a960329b320cdbbad62293cc24497fba34ea9b
 
 #EXTINF:-1 tvg-id="DAZN_F1_720p_" tvg-name="DAZN F1 720p **" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="MOTOR",DAZN F1 720p **
-acestream://6f02acfff801293b7b64b377533dc8676294c479
+acestream://bde7a5179b0d5dcbcdcadeddddcbcd128aca7c61
 
 #EXTINF:-1 tvg-id="DAZN_F1_720p_" tvg-name="DAZN F1 720p **" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="MOTOR",DAZN F1 720p **
-acestream://9dac80fe4cfbc87edd35cab65f91abd9fb971739
+acestream://467a8996171ed43478334e7881c5d13f82b69c57
 
 #EXTINF:-1 tvg-id="DAZN_F1_1080p_" tvg-name="DAZN F1 1080p *" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="MOTOR",DAZN F1 1080p *
-acestream://79587e4c7a6ae12905a6fc8b61147fc59aa38480
+acestream://ce8aeff26f552143c31e4ef64f82b5a2fd56b661
 
 #EXTINF:-1 tvg-id="DAZN_F1_1080p_" tvg-name="DAZN F1 1080p *" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="MOTOR",DAZN F1 1080p *
-acestream://9944d8bef913ec380e11bec0ea7d565f449604c6
+acestream://295605d40eee5ba2b9edbae2c69db08e531701e2
 
 #EXTINF:-1 tvg-id="DAZN_F1_1080p_" tvg-name="DAZN F1 1080p **" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="MOTOR",DAZN F1 1080p **
-acestream://70ebe42b14d792f74acf931da7d4eb649bb2df0e
+acestream://295605d40eee5ba2b9edbae2c69db08e531701e2
 
 #EXTINF:-1 tvg-id="DAZN_F1_1080p_" tvg-name="DAZN F1 1080p **" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="MOTOR",DAZN F1 1080p **
-acestream://8ddb70f5fe3c221d71803481368d4f0a2bbf3667
+acestream://295605d40eee5ba2b9edbae2c69db08e531701e2
 
 #EXTINF:-1 tvg-id="DAZN_F1_1080p_" tvg-name="DAZN F1 1080p **" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="MOTOR",DAZN F1 1080p **
-acestream://9b1fa0be70ab0bcc78182631d2bff80ade31e940
+acestream://103960d205a386d093beb4b220ca94d0050aea1e
 
 #EXTINF:-1 tvg-id="LaLiga_TV_Hypermotion_720p_" tvg-name="LaLiga TV Hypermotion 720p *" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA_LIGA",LaLiga TV Hypermotion 720p *
 acestream://0ac326b3cc8701f1155ea68c07ebf6090f684e80
@@ -128,31 +194,31 @@ acestream://f18ad0066d5b194782d383bdd5abd830b2e7c168
 acestream://1285fbe392b67c3fbc2284fcef8094d06c65eee5
 
 #EXTINF:-1 tvg-id="DAZN_LaLiga_720p_" tvg-name="DAZN LaLiga 720p **" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="LA_LIGA",DAZN LaLiga 720p **
-acestream://819b5627494a7830591ed7b995268315edcc7d0a
+acestream://00974653d1d8c432ef1fa0ef93b63519231faa3f
 
 #EXTINF:-1 tvg-id="DAZN_LaLiga_1080p_" tvg-name="DAZN LaLiga 1080p *" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="LA_LIGA",DAZN LaLiga 1080p *
 acestream://7f11f3366b520f71adedddf6ff1ad70362cc6a65
 
 #EXTINF:-1 tvg-id="M_LaLiga_720p_" tvg-name="M+ LaLiga 720p *" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA_LIGA",M+ LaLiga 720p *
-acestream://9a38eeaf69cbb004ec09583cbea626f326f49f49
+acestream://e80fc6192b49b080d9cc87f3f448dcb408a4c6e6
 
 #EXTINF:-1 tvg-id="M_LaLiga_720p_" tvg-name="M+ LaLiga 720p *" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA_LIGA",M+ LaLiga 720p *
-acestream://18b5d3d96b259a772d2ef4817fe6983e111ae6a9
+acestream://e80fc6192b49b080d9cc87f3f448dcb408a4c6e6
 
 #EXTINF:-1 tvg-id="M_LaLiga_720p_" tvg-name="M+ LaLiga 720p **" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA_LIGA",M+ LaLiga 720p **
 acestream://045fd3d76dfd193437543d8104d04d868d29bb41
 
 #EXTINF:-1 tvg-id="M_LaLiga_1080p_" tvg-name="M+ LaLiga 1080p *" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA_LIGA",M+ LaLiga 1080p *
-acestream://2c90acc97a9d80dbaa5c13efaff0967a57aa31bd
+acestream://e2e77a9286f288041a9e981b6524b655723897ec
 
 #EXTINF:-1 tvg-id="M_LaLiga_1080p_" tvg-name="M+ LaLiga 1080p **" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA_LIGA",M+ LaLiga 1080p **
-acestream://a037fc909bdc14f3741e8e357ab255c5eb50db3c
+acestream://882fd5082c2848801d964b76174c8bfdc571e6f5
 
 #EXTINF:-1 tvg-id="M_LaLiga_1080p_" tvg-name="M+ LaLiga 1080p **" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA_LIGA",M+ LaLiga 1080p **
-acestream://a6c284e70d65e82171536ba58d8457e2c6fe6ff2
+acestream://cb2d111a304bb5a1b9770e9f331148155045717d
 
 #EXTINF:-1 tvg-id="M_LaLiga_1080p_" tvg-name="M+ LaLiga 1080p **" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA_LIGA",M+ LaLiga 1080p **
-acestream://aa1e23b2456bcee1eebaae19dc222fe8827375f7
+acestream://faff1685aede16cf4347e3071f5b9d2d78e2b983
 
 #EXTINF:-1 tvg-id="M_LaLiga_2_1080p_" tvg-name="M+ LaLiga 2 1080p **" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA_LIGA",M+ LaLiga 2 1080p **
 acestream://10f8b302cc3b2eb96ee53130286988f07845467a
@@ -164,16 +230,16 @@ acestream://0f7f38b18839697ff23a3a50b692a37c7b20527a
 acestream://ee143cc1cc38fc76a9a3ee3842d1d8ec0960eda9
 
 #EXTINF:-1 tvg-id="M_Liga_de_Campeones_720p_" tvg-name="M+ Liga de Campeones 720p **" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LIGA_DE_CAMPEONES",M+ Liga de Campeones 720p **
-acestream://463c956dd6bf90bf91583752e0c633511e45a9e9
+acestream://f95fc7fd20d9e5f819f051041fe47fe45377ca12
 
 #EXTINF:-1 tvg-id="M_Liga_de_Campeones_1080p_" tvg-name="M+ Liga de Campeones 1080p **" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LIGA_DE_CAMPEONES",M+ Liga de Campeones 1080p **
-acestream://68d1621b35cbabb84633b9fb82e81b03056ffe02
+acestream://d5de19e63a3a302fa47eb4b1b9ff99ec9e623a3b
 
 #EXTINF:-1 tvg-id="M_Liga_de_Campeones_2_1080p_" tvg-name="M+ Liga de Campeones 2 1080p *" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LIGA_DE_CAMPEONES",M+ Liga de Campeones 2 1080p *
-acestream://935afe310d3d04e88eafbb279cc6e2739140107c
+acestream://98dbce760b7cc6eb2dbfb31a379e5debcaaf93f7
 
 #EXTINF:-1 tvg-id="M_Liga_de_Campeones_2_1080p_" tvg-name="M+ Liga de Campeones 2 1080p **" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LIGA_DE_CAMPEONES",M+ Liga de Campeones 2 1080p **
-acestream://e4dc9305ef1933314ef31c9aa476e7eba38de6e8
+acestream://b4c767a5c821cb0047b9a03beda901f9d7845e7a
 
 #EXTINF:-1 tvg-id="M_Liga_de_Campeones_2_1080p_" tvg-name="M+ Liga de Campeones 2 1080p **" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LIGA_DE_CAMPEONES",M+ Liga de Campeones 2 1080p **
 acestream://7984a4450c0e9e1584003ed58c0a2e95da20316a
@@ -206,25 +272,25 @@ acestream://f57b01f2507e4ec4fad3cd81aece503d185120a7
 acestream://1f528ed789f615ceccb4f878634ea2b767ec7442
 
 #EXTINF:-1 tvg-id="MOVISTAR_PLUS_720p_" tvg-name="MOVISTAR PLUS 720p *" tvg-logo="https://i.ibb.co/hFYPWbpJ/plus.png" group-title="MOVISTAR",MOVISTAR PLUS 720p *
-acestream://d2b5299ed45cbaf35482bb0869b2c2f75fbed64a
+acestream://3be2653f8a13e731572ac5a3e01200397f4d3f59
 
 #EXTINF:-1 tvg-id="MOVISTAR_PLUS_1080p_" tvg-name="MOVISTAR PLUS 1080p *" tvg-logo="https://i.ibb.co/hFYPWbpJ/plus.png" group-title="MOVISTAR",MOVISTAR PLUS 1080p *
-acestream://96cc6b02a0ce66ed3a01d9904e7ee8db0f2da5d7
+acestream://95a4c66f2f7c7c3a39006d04ad8fa77109696e97
 
 #EXTINF:-1 tvg-id="MOVISTAR_PLUS_1080p_" tvg-name="MOVISTAR PLUS 1080p **" tvg-logo="https://i.ibb.co/hFYPWbpJ/plus.png" group-title="MOVISTAR",MOVISTAR PLUS 1080p **
 acestream://68b53041272592f4fbf00bf38cd91e54a4e16abf
 
 #EXTINF:-1 tvg-id="M_Deportes_720p_" tvg-name="M+ Deportes 720p *" tvg-logo="https://i.ibb.co/CV4CLjz/deportes.png" group-title="DEPORTES",M+ Deportes 720p *
-acestream://41446170bcb67823481f395a55ac89eab981660a
+acestream://23dafc84a05a5492aa029ba82057ed0e5ab76804
 
 #EXTINF:-1 tvg-id="M_Deportes_720p_" tvg-name="M+ Deportes 720p **" tvg-logo="https://i.ibb.co/CV4CLjz/deportes.png" group-title="DEPORTES",M+ Deportes 720p **
-acestream://3ba3863c20e3b14a379ed7812cbc52c606bfbe9b
+acestream://8a2a65cc953c7da419d809d536d56b8ba40e8070
 
 #EXTINF:-1 tvg-id="M_Deportes_1080p_" tvg-name="M+ Deportes 1080p *" tvg-logo="https://i.ibb.co/CV4CLjz/deportes.png" group-title="DEPORTES",M+ Deportes 1080p *
-acestream://64e015e8aed9abcad5c7dd960b6a1d07e6deb039
+acestream://23dafc84a05a5492aa029ba82057ed0e5ab76804
 
 #EXTINF:-1 tvg-id="M_Deportes_1080p_" tvg-name="M+ Deportes 1080p **" tvg-logo="https://i.ibb.co/CV4CLjz/deportes.png" group-title="DEPORTES",M+ Deportes 1080p **
-acestream://e1cbf42f80ce35e6ec7c69d8c5307245aebfd1d0
+acestream://23dafc84a05a5492aa029ba82057ed0e5ab76804
 
 #EXTINF:-1 tvg-id="M_Deportes_2_720p_" tvg-name="M+ Deportes 2 720p *" tvg-logo="https://i.ibb.co/CV4CLjz/deportes.png" group-title="DEPORTES",M+ Deportes 2 720p *
 acestream://f62f06bb905564bf718467658947e24c2b21735f
@@ -268,11 +334,15 @@ acestream://cba0a0e912830656b12ca19d5a988d00d05ae493
 #EXTINF:-1 tvg-id="M_Deportes_7_1080p_" tvg-name="M+ Deportes 7 1080p *" tvg-logo="https://i.ibb.co/CV4CLjz/deportes.png" group-title="DEPORTES",M+ Deportes 7 1080p *
 acestream://a9ad43cc44c582584feb87dea04179517a3d8460
 
-#EXTINF:-1 tvg-id="
+#EXTINF:-1 tvg-id="M_Deportes_7_1080p_" tvg-name="M+ Deportes 7 1080p *" tvg-logo="<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUQqCoINjJZDwBSqsSaSbBtJlZnybfBRWVAdJkD67udw&s=10" group-title="DEPORTES",M+ Vamos
+acestream://0d1a7eb1d630e1760e69311ae8c6b3277d57fe9e
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://www.sportsvideo.org/wp-content/uploads/2016/01/tennis-channel-logo-e1518530950839.jpg" group-title="TENNIS",Tennis Channel 1080p **
 acestream://f31555f85bdde1fca8685d9e3a457e5aca5f3bc3
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://github.com/davidmuma/picons_dobleM/blob/master/icon/Onetoro.png?raw=true" group-title="TOROS",Onetoro TV 1080p *
 acestream://761db2c22f9becefb18b8d9c9028a1e7c0167651
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.prod.website-files.com/5cf5a026c170934c311c121c/63ab4f5a7a18d4001ca360c9_UFC_FightPass_hor_neg.png" group-title="UFC",UFC FIGHT PASS *
 acestream://477b3ea6be34bfd669cc35c5cdff8b18a3ad79f8
 #EXTINF:-1 tvg-id="" tvg-logo="https://cdn.prod.website-files.com/5cf5a026c170934c311c121c/63ab4f5a7a18d4001ca360c9_UFC_FightPass_hor_neg.png" group-title="UFC",UFC FIGHT PASS *
