@@ -8,13 +8,13 @@ acestream:?infohash=1a9881100f3f1dcd2c7d5801f83ce5d2f425ce7e&title=Resident%20Ev
 acestream:?infohash=3a9e9da7d372fc2e4a796b2e420d8547a151b323&title=Tadeo%20Jones%20y%20La%20Lampara%20Maravillosa%20%5BBluray%20720p%5D%5BEsp%5D&transport_type=bt
 
 #EXTINF:-1 tvg-id="La1.TV" tvg-name="La 1" tvg-logo="https://graph.facebook.com/la1detve/picture?width=200&height=200" group-title="TDT",La 1
-https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
+acestream://c716ee2a4842eb465d99cced065d2a8aa26086b1
 #EXTINF:-1 tvg-id="La2.TV" tvg-name="La 2" tvg-logo="https://graph.facebook.com/la2detve/picture?width=200&height=200" group-title="TDT",La 2
 https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8
 #EXTINF:-1 tvg-id="Antena3.es" tvg-name="Antena 3" tvg-logo="https://i.imgur.com/j3SP4BS.png" group-title="TDT",Antena 3
 http://177.10.184.193:8000/play/a06a/index.m3u8
 #EXTINF:-1 tvg-id="Cuatro.es" tvg-name="Cuatro" tvg-logo="https://i.imgur.com/zROxNap.png" group-title="TDT",Cuatro
-https://livehlsdai-i.akamaihd.net/hls/live/571643/cuatro/bitrate_1.m3u8
+acestream://d631dd998e0c989a944ee8752753a92b51387d22
 #EXTINF:-1 tvg-id="Telecinco.es" tvg-name="Telecinco" tvg-logo="https://i.imgur.com/JECsKdk.png" group-title="TDT",Telecinco
 https://livehlsdai-i.akamaihd.net/hls/live/571640/telecinco/bitrate_1.m3u8
 #EXTINF:-1 tvg-id="LaSexta.es" tvg-name="La Sexta" tvg-logo="https://i.imgur.com/b59MxgM.png" group-title="TDT",La Sexta
