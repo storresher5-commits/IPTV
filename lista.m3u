@@ -194,10 +194,19 @@ acestream://f18ad0066d5b194782d383bdd5abd830b2e7c168
 acestream://1285fbe392b67c3fbc2284fcef8094d06c65eee5
 
 #EXTINF:-1 tvg-id="DAZN_LaLiga_720p_" tvg-name="DAZN LaLiga 720p **" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="LA_LIGA",DAZN LaLiga 720p **
-acestream://00974653d1d8c432ef1fa0ef93b63519231faa3f
+acestream://474c09e3e2f551d97b6da4f08ba903799cf7e8e2
 
 #EXTINF:-1 tvg-id="DAZN_LaLiga_1080p_" tvg-name="DAZN LaLiga 1080p *" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="LA_LIGA",DAZN LaLiga 1080p *
-acestream://7f11f3366b520f71adedddf6ff1ad70362cc6a65
+acestream://ddbaea5fa3e707d2bd3f94b1dca30c1130f86783
+
+#EXTINF:-1 tvg-id="DAZN_LaLiga_1080p_" tvg-name="DAZN LaLiga 1080p *" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="LA_LIGA",DAZN LaLiga 1080p *
+acestream://fb3b18df795712466fb645236c32f0d96457da8a
+
+#EXTINF:-1 tvg-id="DAZN_LaLiga_1080p_" tvg-name="DAZN LaLiga 1080p *" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="LA_LIGA",DAZN LaLiga 1080p *
+acestream://4361bb8c0aa9f10ca0cbdda09a10d359ec13ece5
+
+#EXTINF:-1 tvg-id="DAZN_LaLiga_1080p_" tvg-name="DAZN LaLiga 1080p *" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="LA_LIGA",DAZN LaLiga 1080p *
+acestream://8b37a1f1eb0a414dcb208e4c6c2f9af533224abd
 
 #EXTINF:-1 tvg-id="M_LaLiga_720p_" tvg-name="M+ LaLiga 720p *" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA_LIGA",M+ LaLiga 720p *
 acestream://e80fc6192b49b080d9cc87f3f448dcb408a4c6e6
