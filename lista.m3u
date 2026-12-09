@@ -353,17 +353,22 @@ acestream://0f7f38b18839697ff23a3a50b692a37c7b20527a
 #EXTINF:-1 tvg-id="M_LaLiga_3_1080p_" tvg-name="M+ LaLiga 3 1080p **" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LA_LIGA",M+ LaLiga 3 1080p **
 acestream://ee143cc1cc38fc76a9a3ee3842d1d8ec0960eda9
 
-#EXTINF:-1 tvg-id="M_Liga_de_Campeones_720p_" tvg-name="M+ Liga de Campeones 720p **" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LIGA_DE_CAMPEONES",M+ Liga de Campeones 720p **
-acestream://f95fc7fd20d9e5f819f051041fe47fe45377ca12
-
-#EXTINF:-1 tvg-id="M_Liga_de_Campeones_1080p_" tvg-name="M+ Liga de Campeones 1080p **" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LIGA_DE_CAMPEONES",M+ Liga de Campeones 1080p **
-acestream://d5de19e63a3a302fa47eb4b1b9ff99ec9e623a3b
+#EXTINF:-1 tvg-id="M_Liga_de_Campeones_1080p_" tvg-name="M+ Liga de Campeones 1080p **" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Liga_de_Campeones_por_Movistar_Plus%2B_2022_logo.svg/3840px-Liga_de_Campeones_por_Movistar_Plus%2B_2022_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="LIGA_DE_CAMPEONES",M+ Liga de Campeones 1080p
+acestream://567cfd867ccb1f07fe8d65e415841e3b32180af5
+#EXTINF:-1 tvg-id="M_Liga_de_Campeones_1080p_" tvg-name="M+ Liga de Campeones 1080p **" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Liga_de_Campeones_por_Movistar_Plus%2B_2022_logo.svg/3840px-Liga_de_Campeones_por_Movistar_Plus%2B_2022_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="LIGA_DE_CAMPEONES",M+ Liga de Campeones 1080p **
+acestream://ac21a32b6a6eaded381caa508d1a83c796b36cba
+EXTINF:-1 tvg-id="M_Liga_de_Campeones_1080p_" tvg-name="M+ Liga de Campeones 1080p **" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Liga_de_Campeones_por_Movistar_Plus%2B_2022_logo.svg/3840px-Liga_de_Campeones_por_Movistar_Plus%2B_2022_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="LIGA_DE_CAMPEONES",M+ Liga de Campeones 1080p **
+acestream://e880ab7163b092526a6c85c578d04a5a66658b9e
+#EXTINF:-1 tvg-id="M_Liga_de_Campeones_1080p_" tvg-name="M+ Liga de Campeones 1080p **" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Liga_de_Campeones_por_Movistar_Plus%2B_2022_logo.svg/3840px-Liga_de_Campeones_por_Movistar_Plus%2B_2022_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="LIGA_DE_CAMPEONES",M+ Liga de Campeones 1080p **
+acestream://a04015db1c03bf7b0f58702fb253da3c3f375f65
+#EXTINF:-1 tvg-id="M_Liga_de_Campeones_1080p_" tvg-name="M+ Liga de Campeones 1080p **" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Liga_de_Campeones_por_Movistar_Plus%2B_2022_logo.svg/3840px-Liga_de_Campeones_por_Movistar_Plus%2B_2022_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="LIGA_DE_CAMPEONES",M+ Liga de Campeones 1080p **
+acestream://0841f581fedc91402372e3c9bd6479be38b82342
 
 #EXTINF:-1 tvg-id="M_Liga_de_Campeones_2_1080p_" tvg-name="M+ Liga de Campeones 2 1080p *" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LIGA_DE_CAMPEONES",M+ Liga de Campeones 2 1080p *
-acestream://98dbce760b7cc6eb2dbfb31a379e5debcaaf93f7
+acestream://08a08761320d722f21f5cd9d43062805ea848be6
 
 #EXTINF:-1 tvg-id="M_Liga_de_Campeones_2_1080p_" tvg-name="M+ Liga de Campeones 2 1080p **" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LIGA_DE_CAMPEONES",M+ Liga de Campeones 2 1080p **
-acestream://b4c767a5c821cb0047b9a03beda901f9d7845e7a
+acestream://658946dcef46b8a61cf8d877ec3849b4bcd2a36b
 
 #EXTINF:-1 tvg-id="M_Liga_de_Campeones_2_1080p_" tvg-name="M+ Liga de Campeones 2 1080p **" tvg-logo="https://i.ibb.co/yfV1Q8n/liga.png" group-title="LIGA_DE_CAMPEONES",M+ Liga de Campeones 2 1080p **
 acestream://7984a4450c0e9e1584003ed58c0a2e95da20316a
@@ -396,13 +401,13 @@ acestream://f57b01f2507e4ec4fad3cd81aece503d185120a7
 acestream://1f528ed789f615ceccb4f878634ea2b767ec7442
 
 #EXTINF:-1 tvg-id="MOVISTAR_PLUS_720p_" tvg-name="MOVISTAR PLUS 720p *" tvg-logo="https://i.ibb.co/hFYPWbpJ/plus.png" group-title="MOVISTAR",MOVISTAR PLUS 720p *
-acestream://3be2653f8a13e731572ac5a3e01200397f4d3f59
+acestream://ee5cee777bfb92ce8dee9ba65ece5d6762fc5d3f
 
 #EXTINF:-1 tvg-id="MOVISTAR_PLUS_1080p_" tvg-name="MOVISTAR PLUS 1080p *" tvg-logo="https://i.ibb.co/hFYPWbpJ/plus.png" group-title="MOVISTAR",MOVISTAR PLUS 1080p *
-acestream://95a4c66f2f7c7c3a39006d04ad8fa77109696e97
+acestream://491edfa484f320aa2a571d55ee2d1599bca6d329
 
 #EXTINF:-1 tvg-id="MOVISTAR_PLUS_1080p_" tvg-name="MOVISTAR PLUS 1080p **" tvg-logo="https://i.ibb.co/hFYPWbpJ/plus.png" group-title="MOVISTAR",MOVISTAR PLUS 1080p **
-acestream://68b53041272592f4fbf00bf38cd91e54a4e16abf
+acestream://4ad4d62ee3d24bb84e0b4e23d7c36c0cf4c10fa0
 
 #EXTINF:-1 tvg-id="M_Deportes_720p_" tvg-name="M+ Deportes 720p *" tvg-logo="https://i.ibb.co/CV4CLjz/deportes.png" group-title="DEPORTES",M+ Deportes 720p *
 acestream://23dafc84a05a5492aa029ba82057ed0e5ab76804
