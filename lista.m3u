@@ -2,7 +2,7 @@
 #EXTVLCOPT:network-caching=1000
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://m.media-amazon.com/images/M/MV5BZTAzYjEyNjYtMmJlMS00Yjk4LWJjNTctYjU2MGVlZTM2MmU5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" group-title="Peliculas", Resident Evil FHD
-acestream:?infohash=1a9881100f3f1dcd2c7d5801f83ce5d2f425ce7e&title=Resident%20Evil%20(2026)%20%5BBluray%201080p%5D%5BEsp%5D&transport_type=bt
+acestream://d617b21308586dd2e7519d100908373e016d10d6
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://www.cinesa.es/media/ldwfo42g/ref_tj4_poster_paititi_0014_low_1920px.jpg" group-title="Peliculas", Tadeo Jones Y La Lámpara Maravillosa
 acestream:?infohash=3a9e9da7d372fc2e4a796b2e420d8547a151b323&title=Tadeo%20Jones%20y%20La%20Lampara%20Maravillosa%20%5BBluray%20720p%5D%5BEsp%5D&transport_type=bt
