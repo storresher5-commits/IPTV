@@ -13,7 +13,7 @@ acestream:?infohash=fea38341b224ff5724b9517bf07567cb13829040
 #EXTINF:-1 tvg-name="La 1" tvg-logo="https://graph.facebook.com/la1detve/picture?width=200&height=200" group-title="TDT",La 1
 https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
 #EXTINF:-1 tvg-name="La 1 (-2h)" tvg-logo="https://graph.facebook.com/la1detve/picture?width=200&height=200" group-title="TDT",La 1 (-2h)
-https://requestrouter3.cdn.agiletv.net/__cl/cg:lv-v1/__c/La1_HD/__op/delay-dash-wv/__f/manifest.mpd
+acestream://d617b21308586dd2e7519d100908373e016d10d6
 #EXTINF:-1 tvg-name="La 2" tvg-logo="https://graph.facebook.com/la2detve/picture?width=200&height=200" group-title="TDT",La 2
 https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8
 #EXTINF:-1 tvg-name="La 2 (-2h)" tvg-logo="https://graph.facebook.com/la2detve/picture?width=200&height=200" group-title="TDT",La 2 (-2h)
